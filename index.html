@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>CloudFront Static Site</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <p class="badge">AWS CloudFormation + CloudFront + S3</p>
+
+      <h1>Sito statico distribuito con CloudFront</h1>
+
+      <p class="subtitle">
+        Questa pagina è servita pubblicamente tramite CloudFront, mentre il bucket S3 resta privato.
+      </p>
+
+      <div class="card">
+        <h2>Configurazione attiva</h2>
+
+        <ul>
+          <li>Bucket S3 privato</li>
+          <li>CloudFront pubblico</li>
+          <li>Origin Access Control abilitato</li>
+          <li>HTTPS tramite dominio CloudFront</li>
+          <li>Accessibile da Internet</li>
+        </ul>
+      </div>
+
+      <button id="checkButton">Test JavaScript</button>
+
+      <p id="message"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
